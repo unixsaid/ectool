@@ -1,7 +1,6 @@
 # Ectool Manual
 
 This manual covers the concepts, the recipe format, the context, selectors, and the available actions.
-More information on how to use the CLI is available through its help command.
 
 ### Table of Contents
 
